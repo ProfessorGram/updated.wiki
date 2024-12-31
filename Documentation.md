@@ -1,23 +1,12 @@
-The Last updated (**updated**) module enables the display of information about when a node was last updated.
-
-Last updated information is always available in the Administrative GUI, and may also be made available in the User GUI.  Last updated functionality can be activated across an entire Content type, or on a Node-by-Node basis.  Extensive documentation regarding how to install, activate, configure, administer and use this module is available at:
-https://github.com/backdrop-contrib/updated/wiki
-
-
-## Installation
-Please follow the official Backdrop CMS module installation workflow located at:  
-https://backdropcms.org/guide/modules
+The Last updated module displays information about the last time a node was updated as an addendum to node creation information. Post-activation, node update information is always available in the Administrative GUI, and can be made visible in the User GUI.
 
 ## Administrative GUI Visibility
-The day, date and time of the last node update appears as a read-only field in the "Authoring information" section of the node edit form.
+### Configuration By Content Type
+Last updated functionality appears in the Administrative GUI as a read-only **Last updated** field in the **Authoring information** tab of the Node edit form.
 
-## User GUI Visibility
-Post activation, the day, date and time of the last node update appears as an addendum to the node creation information appearing by default in the User GUI.
+For this information to appear, the Content type of the Node must have Last updated functionality activated. 
 
-## How To Expose Last Updated Information
-
-### By Content Type
-To control the display of Last updated information for an entire Content type in the User GUI, visit:
+To activate Last updated functionality for a Content Type, visit:
 
 **Administration > Structure > Content types**
 
@@ -25,22 +14,37 @@ or
 
 **admin/structure/types**
 
-To view a list of all available Content types.
+A list of Content types will be presented.
 
-Click **Configure** on the target Content type.  To activate Last updated functionality for the Content type, verify that the checkbox labeled ***Display last updated date*** in the ***Display settings*** tab is checked.  If it is, Last updated information should appear in the display of every instance of that Content type in the User GUI.
+- Click **Configure** on the Content Type for which Last updated is to be configured
+- Scroll down to the bottom of the edit form
+- Click on the **Display settings** tab.  
+- Ensure the **Display author and date information** checkbox is checked
+- Ensure the **Display last updated date** checkbox is checked
+- Click **SAVE CONTENT TYPE**
 
-### By Individual Node
-To control the display of Last updated information for an individual Node in the User GUI, visit:
+The **Last updated** field should now appear in the **Authoring information** tab of the edit form for each Node of that Content type.
 
-**Administration > Structure > Content types**
+### Configuration By Node
+To control whether or not Last updated information appears along with creation information regarding a Node displayed in the User GUI, visit:
+
+**Administration > Content**
 
 or
 
-**admin/structure/types**
+**admin/content**
 
-To view a list of all available Nodes.  
+A list of Nodes will be presented.
 
-Click **Edit** on the target Node.  To activate Last updated functionality for that individual Node, verify that the checkbox labeled ***Display updated date*** in the ***Publishing options*** tab is checked.  If it is, Last updated information should appear in the display of that individual Node in the User GUI.
+- Click **Edit** on the Content Type for which Last updated is to be configured
+- Scroll down to the bottom of the Node type edit form
+- The ***Publishing options*** tab should be displayed.
+- Ensure **Display author and date information** is checked
+- Look for the **Additional options** section
+- Ensure the **Display last updated date** checkbox is checked
+- Click **SAVE**
+
+**Last updated** information should now appear as an addendum to the Node author and creation information displayed in the User GUI.
 
 ## Issues
 Questions, Bug reports and Feature requests can all be added to the Issue Queue for this module, located at:
